@@ -695,6 +695,18 @@ iframe {
   width: 35px;
 }
 
+.briefing-section .xpguard-link {
+  display: block;
+  margin-top: 1.5rem;
+}
+
+.briefing-section img.xpguard-logo {
+  width: 300px;
+  max-width: 80vw;
+  height: auto;
+  border-radius: 8px;
+}
+
 #briefingHeader {
   color: var(--darkblue);
   animation: pulse 2s ease-in-out infinite;

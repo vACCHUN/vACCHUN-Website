@@ -104,6 +104,9 @@ require_once "./standParser.php";
                 <h2 id="briefingHeader">Briefing for Budapest Airport</h2>
             </a>
         </div>
+        <a href="https://xpguard.net/" target="_blank" rel="noopener noreferrer" class="xpguard-link">
+            <img src="../img/for-pilots/xpguard.png" alt="XPGuard - www.xpguard.net" class="xpguard-logo">
+        </a>
     </section>
     <section class="notam-section">
         <h1 id="NOTAM">NOTAM</h1>
