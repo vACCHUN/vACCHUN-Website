@@ -14,7 +14,7 @@ require_once "./standParser.php";
     <script src="../js/nav.js" type="module" defer></script>
     <script src="../js/chartviewer/chart.js" type="module" defer></script>
     <script src="../js/langCookie.js?v=2"></script>
-    <link rel="stylesheet" href="../css/for-pilots.css">
+    <link rel="stylesheet" href="../css/for-pilots.css?v=2">
     <link rel="stylesheet" href="../css/nav.css">
     <link rel="stylesheet" href="../css/header.css">
     <link rel="icon" href="../img/favicon.png" type="image/icon-type">
